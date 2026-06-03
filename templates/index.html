@@ -1,0 +1,20 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Try-Media</title>
+    <link rel="stylesheet" href="{%static 'css/index.css'%}">
+</head>
+<body>
+    <h1>Wellcome To Try-Media!!!!</h1>
+    <div class="links">
+        <p class="choose">Choose one of them and wacth the New News :-</p><br>
+        <a href="{% url 'fana'%}">FANA News</a><br>
+        <a href="{% url 'ebs'%}">EBS News</a><br>
+        <a href="{% url 'abay'%}">ABBAY News</a><br>
+        <a href="{% url 'etv'%}">ETV News</a>
+    </div>
+</body>
+</html>
